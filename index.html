@@ -90,7 +90,11 @@ a{color:inherit}
 .museo{position:relative;display:block;width:max-content;margin:1.6rem 0 0 1rem;background:var(--papel);border:2.5px solid var(--tinta);border-radius:12px;padding:.35rem .6rem;box-shadow:3px 3px 0 var(--tinta)}
 .museo img{height:38px;width:auto;display:block}
 .museo + .cinta{margin-top:1.2rem}
-.volver{justify-self:start;width:max-content;background:var(--papel);color:var(--tinta);position:relative;z-index:2;margin-bottom:.2rem}
+.candado[aria-pressed="true"]{background:var(--rosa);color:var(--papel)}
+#edicion.fijo [data-acc=mas],#edicion.fijo [data-acc=menos],#edicion.fijo [data-acc=izq],#edicion.fijo [data-acc=der]{opacity:.35;pointer-events:none}
+.volver{justify-self:start;width:max-content;display:inline-flex;align-items:center;gap:.3rem;background:var(--papel);color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;padding:.15rem .7rem;font-weight:800;font-size:.8rem;line-height:1.3;text-decoration:none;box-shadow:2px 2px 0 var(--tinta);position:relative;z-index:2;margin-bottom:.2rem}
+body.vistas :is(header.hero, main > section, footer.redes):not(.en-vista){display:none!important}
+body.vistas .en-vista{min-height:100svh}
 .arroba .cartel{justify-self:start;background:var(--rosa);color:var(--papel);border:2.5px solid var(--tinta);border-radius:10px;padding:.2rem .7rem;font-family:var(--f-display);font-size:1.4rem;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--tinta)}
 #igUser{font-weight:800;font-size:1.1rem}
 .chip{background:var(--amarillo);border:2.5px solid var(--tinta);border-radius:999px;padding:.25rem .85rem;font-weight:800;font-size:.95rem}
@@ -334,7 +338,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 <main>
   <section class="band proyecto" id="proyecto">
     <div class="wrap">
-      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
+      <a class="volver" href="#inicio"><span aria-hidden="true">←</span> <span data-i18n="menu">Volver al menú principal</span></a>
       <div style="display:grid;gap:.8rem">
         <span class="eyebrow" data-i18n="eyProyecto">El proyecto</span>
         <h2 data-i18n="h2Proyecto">Arte, trabajo y lucha en el barrio</h2>
@@ -351,7 +355,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <img class="flota adorno" src="dibujos/perro.png" alt="" style="right:-10px;top:18px;width:96px">
     <img class="flota adorno" data-doodle="estrella" alt="" style="left:58%;top:6px;width:52px">
     <div class="wrap" style="display:grid;gap:1.4rem">
-      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
+      <a class="volver" href="#inicio"><span aria-hidden="true">←</span> <span data-i18n="menu">Volver al menú principal</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyProyectos">Proyectos</span>
         <h2 data-i18n="h2Hacemos">Lo que hacemos en Fiorito</h2>
@@ -364,7 +368,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <img class="flota adorno" src="dibujos/chica.png" alt="" style="right:-8px;top:24px;width:78px">
     <img class="flota adorno" data-doodle="ojo" alt="" style="left:62%;top:10px;width:58px">
     <div class="wrap" style="display:grid;gap:1.4rem">
-      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
+      <a class="volver" href="#inicio"><span aria-hidden="true">←</span> <span data-i18n="menu">Volver al menú principal</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyGaleria">La galería</span>
         <h2 data-i18n="h2Muestras">Muestras en la galería BYF</h2>
@@ -377,7 +381,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <section class="band fiesta collage" id="collage">
     <img class="flota adorno" src="dibujos/mariposa.png" alt="" style="right:-6px;top:14px;width:80px">
     <div class="wrap">
-      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
+      <a class="volver" href="#inicio"><span aria-hidden="true">←</span> <span data-i18n="menu">Volver al menú principal</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyCollage">Collage</span>
         <h2 data-i18n="h2Collage">Armá tu collage y compartilo</h2>
@@ -421,6 +425,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
               <button class="btn sm" type="button" data-acc="arriba" data-i18n="adelante">Adelante</button>
               <button class="btn sm" type="button" data-acc="abajo" data-i18n="atras">Atrás</button>
               <button class="btn sm" type="button" data-acc="borrar" data-i18n="quitar">Quitar</button>
+              <button class="btn sm candado" type="button" data-acc="candado" aria-pressed="false" aria-label="Fijar el elemento" data-i18n-aria="fijar"><span aria-hidden="true">🔓</span></button>
             </div>
           </div>
           <div class="fila">
@@ -467,7 +472,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <img class="flota adorno" src="dibujos/cucaracha.png" alt="" style="left:22%;top:14px;width:50px">
   <img class="flota adorno" data-doodle="flor" alt="" style="right:30%;bottom:22px;width:70px">
   <div class="wrap">
-      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
+      <a class="volver" href="#inicio"><span aria-hidden="true">←</span> <span data-i18n="menu">Volver al menú principal</span></a>
     <h2 data-i18n="redesTitulo">Nuestras redes!!</h2>
     <div class="redes-botones">
       <a class="red ig" href="https://www.instagram.com/bellezayfelicidadfiorito/" target="_blank" rel="noopener">
@@ -688,25 +693,30 @@ function dibujar(conSel=true){
   items.forEach(it=>{
     cx.save();cx.translate(it.x,it.y);cx.rotate(it.r);cx.scale(it.s,it.s);
     const w=it.img.width,h=it.img.height;cx.drawImage(it.img,-w/2,-h/2);
-    if(conSel&&it===sel){cx.setLineDash([18,12]);cx.lineWidth=5/it.s;cx.strokeStyle=fondo===COL.tinta?COL.am:COL.tinta;cx.strokeRect(-w/2-10,-h/2-10,w+20,h+20)}
+    if(conSel&&it===sel){if(!it.fijo)cx.setLineDash([18,12]);cx.lineWidth=5/it.s;cx.strokeStyle=fondo===COL.tinta?COL.am:COL.tinta;cx.strokeRect(-w/2-10,-h/2-10,w+20,h+20);
+      if(it.fijo){cx.setLineDash([]);cx.translate(w/2+10,-h/2-10);cx.scale(1/it.s,1/it.s);candado()}}
     cx.restore();
   });
   // firma
   {const f=n=>"700 "+n+"px Gaegu, 'Comic Sans MS', cursive",l1="Belleza y Felicidad Fiorito",l2="Museo Reina Sofía · Madrid";
   cx.save();cx.textBaseline="middle";cx.textAlign="center";
-  cx.font=f(78);const w1=cx.measureText(l1).width;cx.font=f(50);const w2=cx.measureText(l2).width;
-  const bw=Math.min(W-80,Math.max(w1,w2)+80),bh=170;cx.translate(W/2,H-130);cx.rotate(-.025);
-  cx.fillStyle=COL.am;cx.strokeStyle=COL.rosa;cx.lineWidth=7;cx.beginPath();cx.roundRect(-bw/2,-bh/2,bw,bh,26);cx.fill();cx.stroke();
-  cx.fillStyle=COL.rosa;cx.font=f(78);cx.fillText(l1,0,-28,bw-50);cx.font=f(50);cx.fillText(l2,0,46,bw-50);cx.restore()}
+  cx.font=f(46);const w1=cx.measureText(l1).width;cx.font=f(30);const w2=cx.measureText(l2).width;
+  const bw=Math.min(W-80,Math.max(w1,w2)+56),bh=100;cx.translate(W/2,H-76);cx.rotate(-.025);
+  cx.fillStyle=COL.am;cx.strokeStyle=COL.rosa;cx.lineWidth=5;cx.beginPath();cx.roundRect(-bw/2,-bh/2,bw,bh,20);cx.fill();cx.stroke();
+  cx.fillStyle=COL.rosa;cx.font=f(46);cx.fillText(l1,0,-16,bw-40);cx.font=f(30);cx.fillText(l2,0,28,bw-40);cx.restore()}
 }
+// candado cerrado dibujado (insignia amarilla)
+function candado(){cx.fillStyle=COL.am;cx.strokeStyle=COL.tinta;cx.lineWidth=5;cx.beginPath();cx.arc(0,0,40,0,7);cx.fill();cx.stroke();
+  cx.lineWidth=6;cx.beginPath();cx.arc(0,-6,12,Math.PI,0);cx.lineTo(12,4);cx.moveTo(-12,4);cx.lineTo(-12,-6);cx.stroke();
+  cx.fillStyle=COL.tinta;cx.beginPath();cx.roundRect(-19,0,38,26,5);cx.fill()}
 function aLocal(it,px,py){const dx=px-it.x,dy=py-it.y,c=Math.cos(-it.r),s=Math.sin(-it.r);return[(dx*c-dy*s)/it.s,(dx*s+dy*c)/it.s]}
 function tocar(px,py){for(let i=items.length-1;i>=0;i--){const it=items[i];const[lx,ly]=aLocal(it,px,py);if(Math.abs(lx)<=it.img.width/2+10&&Math.abs(ly)<=it.img.height/2+10)return it}return null}
 function pos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]}
 const punteros=new Map();let gesto=null;
 cv.addEventListener("pointerdown",e=>{
   cv.setPointerCapture(e.pointerId);const p=pos(e);punteros.set(e.pointerId,p);
-  if(punteros.size===1){sel=tocar(...p);if(sel){items=items.filter(x=>x!==sel);items.push(sel)}gesto=sel?{tipo:"mover",ox:p[0]-sel.x,oy:p[1]-sel.y}:null;mostrarEdicion();dibujar()}
-  else if(punteros.size===2&&sel){const[a,b]=[...punteros.values()];gesto={tipo:"pinza",d:Math.hypot(b[0]-a[0],b[1]-a[1]),ang:Math.atan2(b[1]-a[1],b[0]-a[0]),s:sel.s,r:sel.r}}
+  if(punteros.size===1){sel=tocar(...p);if(sel&&!sel.fijo){items=items.filter(x=>x!==sel);items.push(sel)}gesto=sel&&!sel.fijo?{tipo:"mover",ox:p[0]-sel.x,oy:p[1]-sel.y}:null;mostrarEdicion();dibujar()}
+  else if(punteros.size===2&&sel&&!sel.fijo){const[a,b]=[...punteros.values()];gesto={tipo:"pinza",d:Math.hypot(b[0]-a[0],b[1]-a[1]),ang:Math.atan2(b[1]-a[1],b[0]-a[0]),s:sel.s,r:sel.r}}
 });
 cv.addEventListener("pointermove",e=>{
   if(!punteros.has(e.pointerId))return;const p=pos(e);punteros.set(e.pointerId,p);if(!sel||!gesto)return;
@@ -714,12 +724,15 @@ cv.addEventListener("pointermove",e=>{
   else if(gesto.tipo==="pinza"&&punteros.size===2){const[a,b]=[...punteros.values()];const d=Math.hypot(b[0]-a[0],b[1]-a[1]);sel.s=Math.min(6,Math.max(.15,gesto.s*d/gesto.d));sel.r=gesto.r+Math.atan2(b[1]-a[1],b[0]-a[0])-gesto.ang}
   dibujar();
 });
-function soltar(e){punteros.delete(e.pointerId);if(punteros.size===1&&sel){const p=[...punteros.values()][0];gesto={tipo:"mover",ox:p[0]-sel.x,oy:p[1]-sel.y}}else if(!punteros.size)gesto=null}
+function soltar(e){punteros.delete(e.pointerId);if(punteros.size===1&&sel&&!sel.fijo){const p=[...punteros.values()][0];gesto={tipo:"mover",ox:p[0]-sel.x,oy:p[1]-sel.y}}else if(!punteros.size)gesto=null}
 cv.addEventListener("pointerup",soltar);cv.addEventListener("pointercancel",soltar);
-cv.addEventListener("wheel",e=>{if(!sel)return;e.preventDefault();sel.s=Math.min(6,Math.max(.15,sel.s*(e.deltaY<0?1.08:.93)));dibujar()},{passive:false});
-function mostrarEdicion(){document.getElementById("edicion").hidden=!sel}
+cv.addEventListener("wheel",e=>{if(!sel||sel.fijo)return;e.preventDefault();sel.s=Math.min(6,Math.max(.15,sel.s*(e.deltaY<0?1.08:.93)));dibujar()},{passive:false});
+function mostrarEdicion(){const ed=document.getElementById("edicion");ed.hidden=!sel;const f=!!(sel&&sel.fijo);ed.classList.toggle("fijo",f);
+  const b=ed.querySelector("[data-acc=candado]");b.setAttribute("aria-pressed",f);b.firstElementChild.textContent=f?"🔒":"🔓"}
 document.getElementById("edicion").addEventListener("click",e=>{
   const a=e.target.closest("[data-acc]")?.dataset.acc;if(!a||!sel)return;
+  if(a==="candado"){sel.fijo=!sel.fijo;mostrarEdicion();dibujar();return}
+  if(sel.fijo&&["mas","menos","izq","der"].includes(a))return;
   if(a==="mas")sel.s=Math.min(6,sel.s*1.15);if(a==="menos")sel.s=Math.max(.15,sel.s/1.15);
   if(a==="izq")sel.r-=.2;if(a==="der")sel.r+=.2;
   // capas: Adelante sube una, Atrás baja una
@@ -870,4 +883,19 @@ function aplicarIdioma(l){
 aplicarIdioma(LANG);
 </script>
 
+<script>
+/* ====== UNA SECCIÓN POR VEZ ====== */
+(()=>{
+  const ids=["inicio","proyecto","fotos","muestras","collage","redes"];
+  document.body.classList.add("vistas");
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  function mostrar(){
+    const id=ids.includes(location.hash.slice(1))?location.hash.slice(1):"inicio";
+    ids.forEach(x=>document.getElementById(x).classList.toggle("en-vista",x===id));
+    scrollTo(0,0);requestAnimationFrame(()=>scrollTo(0,0));
+    if(id==="collage"&&typeof dibujar==="function")dibujar();
+  }
+  addEventListener("hashchange",mostrar);mostrar();
+})();
+</script>
 </body></html>
