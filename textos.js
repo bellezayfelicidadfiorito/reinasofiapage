@@ -6,6 +6,7 @@ window.IDIOMAS = [
 ];
 window.I18N = {
 es:{
+  atras:"Atrás",
   cancelar:"Cancelar", camSacar:"Sacar la foto", camGirar:"Dar vuelta la cámara",
   nav5:"Mirá lo que hacemos en Fiorito!", sacarFoto:"Sacate una foto", compartir:"Compartir imagen", noCompartir:"Este navegador no deja compartir desde acá. Guardá la imagen y subila desde tu galería.", ver:"Ver más",
   muestra:"Muestra",
@@ -56,6 +57,7 @@ es:{
   pies:{}
 },
 en:{
+  atras:"Back",
   cancelar:"Cancel", camSacar:"Take the photo", camGirar:"Flip camera",
   nav5:"See what we do in Fiorito!", sacarFoto:"Take a selfie", compartir:"Share image", noCompartir:"This browser can't share from here. Save the image and post it from your gallery.", ver:"See more",
   muestra:"Exhibition",
@@ -106,6 +108,7 @@ en:{
   pies:{"Taller de serigrafía":"Screen printing workshop","Comedor Gourmet, los sábados":"Comedor Gourmet, on Saturdays","Mural de Javier Barilaro · 2015":"Mural by Javier Barilaro · 2015"}
 },
 fr:{
+  atras:"Arrière",
   cancelar:"Annuler", camSacar:"Prendre la photo", camGirar:"Retourner la caméra",
   nav5:"Regarde ce qu’on fait à Fiorito !", sacarFoto:"Prends-toi en photo", compartir:"Partager l’image", noCompartir:"Ce navigateur ne permet pas de partager d’ici. Enregistre l’image et publie-la depuis ta galerie.", ver:"Voir plus",
   muestra:"Exposition",
@@ -156,6 +159,7 @@ fr:{
   pies:{"Taller de serigrafía":"Atelier de sérigraphie","Comedor Gourmet, los sábados":"Comedor Gourmet, le samedi","Mural de Javier Barilaro · 2015":"Fresque de Javier Barilaro · 2015"}
 },
 it:{
+  atras:"Dietro",
   cancelar:"Annulla", camSacar:"Scatta la foto", camGirar:"Gira la fotocamera",
   nav5:"Guarda cosa facciamo a Fiorito!", sacarFoto:"Fatti una foto", compartir:"Condividi immagine", noCompartir:"Questo browser non permette di condividere da qui. Salva l’immagine e pubblicala dalla tua galleria.", ver:"Vedi di più",
   muestra:"Mostra",
@@ -206,6 +210,7 @@ it:{
   pies:{"Taller de serigrafía":"Laboratorio di serigrafia","Comedor Gourmet, los sábados":"Comedor Gourmet, il sabato","Mural de Javier Barilaro · 2015":"Murale di Javier Barilaro · 2015"}
 },
 pt:{
+  atras:"Para trás",
   cancelar:"Cancelar", camSacar:"Tirar a foto", camGirar:"Virar a câmera",
   nav5:"Veja o que fazemos em Fiorito!", sacarFoto:"Tire uma foto", compartir:"Compartilhar imagem", noCompartir:"Este navegador não deixa compartilhar daqui. Salve a imagem e poste da sua galeria.", ver:"Ver mais",
   muestra:"Exposição",
@@ -256,6 +261,7 @@ pt:{
   pies:{"Taller de serigrafía":"Oficina de serigrafia","Comedor Gourmet, los sábados":"Comedor Gourmet, aos sábados","Mural de Javier Barilaro · 2015":"Mural de Javier Barilaro · 2015"}
 },
 de:{
+  atras:"Nach hinten",
   cancelar:"Abbrechen", camSacar:"Foto aufnehmen", camGirar:"Kamera wechseln",
   nav5:"Schau, was wir in Fiorito machen!", sacarFoto:"Mach ein Foto von dir", compartir:"Bild teilen", noCompartir:"Dieser Browser kann von hier nicht teilen. Speichere das Bild und poste es aus deiner Galerie.", ver:"Mehr sehen",
   muestra:"Ausstellung",
@@ -306,6 +312,7 @@ de:{
   pies:{"Taller de serigrafía":"Siebdruckwerkstatt","Comedor Gourmet, los sábados":"Comedor Gourmet, samstags","Mural de Javier Barilaro · 2015":"Wandbild von Javier Barilaro · 2015"}
 },
 zh:{
+  atras:"后移",
   cancelar:"取消", camSacar:"拍照", camGirar:"切换摄像头",
   nav5:"看看我们在Fiorito做什么！", sacarFoto:"拍张自拍", compartir:"分享图片", noCompartir:"此浏览器无法从这里分享。请保存图片，然后从相册发布。", ver:"查看更多",
   muestra:"展览",
@@ -356,6 +363,7 @@ zh:{
   pies:{"Taller de serigrafía":"丝网印刷工作坊","Comedor Gourmet, los sábados":"Comedor Gourmet，每周六","Mural de Javier Barilaro · 2015":"Javier Barilaro的壁画 · 2015"}
 },
 ja:{
+  atras:"背面へ",
   cancelar:"キャンセル", camSacar:"撮影する", camGirar:"カメラを切り替え",
   nav5:"Fioritoでの活動を見てね！", sacarFoto:"自撮りする", compartir:"画像をシェア", noCompartir:"このブラウザではここからシェアできません。画像を保存して、アルバムから投稿してね。", ver:"もっと見る",
   muestra:"展示",
@@ -406,6 +414,7 @@ ja:{
   pies:{"Taller de serigrafía":"シルクスクリーン工房","Comedor Gourmet, los sábados":"Comedor Gourmet、毎週土曜日","Mural de Javier Barilaro · 2015":"Javier Barilaroの壁画 · 2015"}
 },
 hi:{
+  atras:"पीछे",
   cancelar:"रद्द करें", camSacar:"फ़ोटो खींचें", camGirar:"कैमरा पलटें",
   nav5:"देखो हम Fiorito में क्या करते हैं!", sacarFoto:"अपनी फ़ोटो खींचें", compartir:"छवि साझा करें", noCompartir:"यह ब्राउज़र यहाँ से साझा नहीं कर सकता। छवि सहेजें और अपनी गैलरी से पोस्ट करें।", ver:"और देखें",
   muestra:"प्रदर्शनी",

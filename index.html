@@ -35,18 +35,18 @@ a{color:inherit}
 
 /* HERO */
 .hero{background:var(--rosa) radial-gradient(circle,rgba(255,210,63,.55) 2.2px,transparent 2.8px) 0 0/24px 24px;color:var(--tinta);position:relative;overflow:hidden;
-  margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.5rem);padding-bottom:1.6rem}
-.hero .wrap{position:relative;display:grid;gap:1.2rem}
+  margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + .8rem);padding-bottom:1.2rem}
+.hero .wrap{position:relative;display:grid;gap:.7rem}
 .hero h1{font-size:clamp(3.2rem,15vw,8.5rem);color:var(--papel);
   text-shadow:4px 4px 0 var(--tinta);transform:rotate(-2deg);transform-origin:left}
 /* título = logo; multiply deja ver el rosa donde el logo es blanco (sin z-index ni transform en los padres para que mezcle con el fondo) */
 .hero h1.logo-h1{transform:none;text-shadow:none;line-height:0}
 /* logo 3D: capas apiladas en Z dan espesor; gira solo en el eje Y */
-.hero h1.logo-h1{display:grid;justify-items:center;margin-block:.4rem .2rem}
-.logo{display:block;width:min(74vw,330px);height:auto;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;will-change:transform;
+.hero h1.logo-h1{display:grid;justify-items:center;margin:0}
+.logo{display:block;width:min(56vw,280px,calc(27svh * .84));height:auto;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;will-change:transform;
   filter:drop-shadow(6px 6px 0 rgba(29,18,48,.35))}
 /* rayos de sol que giran detrás del logo */
-.rayos{position:absolute;left:50%;top:330px;width:1100px;height:1100px;margin:-550px 0 0 -550px;border-radius:50%;pointer-events:none;
+.rayos{position:absolute;left:50%;top:200px;width:1100px;height:1100px;margin:-550px 0 0 -550px;border-radius:50%;pointer-events:none;
   background:repeating-conic-gradient(rgba(255,214,234,.38) 0 8deg,transparent 8deg 16deg);
   -webkit-mask:radial-gradient(circle,#000 0 25%,transparent 62%);mask:radial-gradient(circle,#000 0 25%,transparent 62%)}
 @media (prefers-reduced-motion: no-preference){.rayos{animation:girar 70s linear infinite}}
@@ -60,7 +60,7 @@ a{color:inherit}
 @keyframes menea{from{transform:rotate(calc(var(--r,0deg) - 6deg))}to{transform:rotate(calc(var(--r,0deg) + 6deg)) translateY(-6px)}}
 @keyframes camina{0%{left:-100px;transform:scaleX(-1)}48%{left:calc(100% + 10px);transform:scaleX(-1)}50%{left:calc(100% + 10px);transform:scaleX(1)}98%{left:-100px;transform:scaleX(1)}100%{left:-100px;transform:scaleX(-1)}}
 /* cinta que corre abajo */
-.cinta{position:relative;margin-top:2.4rem;background:var(--tinta);color:var(--amarillo);border-block:3px solid var(--tinta);overflow:hidden;transform:rotate(-2deg);margin-inline:-10px;padding-block:.45rem}
+.cinta{position:relative;margin-top:1.4rem;background:var(--tinta);color:var(--amarillo);border-block:3px solid var(--tinta);overflow:hidden;transform:rotate(-2deg);margin-inline:-10px;padding-block:.45rem}
 .cinta-mov{display:flex;width:max-content;font-family:var(--f-display);font-size:1.25rem;white-space:nowrap}
 .cinta-mov span{padding-right:.6rem}
 @media (prefers-reduced-motion: no-preference){.cinta-mov{animation:corre 22s linear infinite}}
@@ -69,15 +69,15 @@ a{color:inherit}
 .btn.boton{gap:.5rem;font-size:1.05rem;padding:.6rem .9rem .6rem .6rem;border-radius:16px}
 .btn.boton img{width:38px;height:38px;object-fit:contain;flex:none;transition:transform .2s}
 /* "Hacé tu collage" destacado arriba; abajo cuatro botones iguales, apenas corridos */
-.nav{display:grid!important;grid-template-columns:1fr!important;gap:1rem;width:100%;max-width:560px;margin-inline:auto}
-.btn.destacado{justify-self:center;width:min(58%,300px);min-height:96px;justify-content:center;gap:.5rem;background:var(--amarillo);
+.nav{display:grid!important;grid-template-columns:1fr!important;gap:.65rem;width:100%;max-width:560px;margin-inline:auto}
+.btn.destacado{justify-self:center;width:min(58%,300px);min-height:62px;justify-content:center;gap:.5rem;background:var(--amarillo);
   font-family:var(--f-display);font-weight:400;font-size:1.3rem;line-height:1.05;text-align:center;padding:.6rem .7rem;border-width:4px;border-radius:20px;
   box-shadow:6px 6px 0 var(--tinta);rotate:-2deg;margin-top:.2rem}
 .btn.destacado img{width:34px;height:34px}
 @media (prefers-reduced-motion: no-preference){.btn.destacado{animation:latido 2.4s ease-in-out infinite}}
 @keyframes latido{0%,100%{scale:1}50%{scale:1.04}}
-.cuatro{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:.8rem .7rem}
-.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.12;min-height:92px;padding:.55rem .5rem;gap:.4rem;font-size:1.16rem}
+.cuatro{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:.6rem .6rem}
+.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.1;min-height:66px;padding:.4rem .5rem;gap:.4rem;font-size:1.1rem}
 .cuatro .boton:nth-child(1){translate:-3px 2px;rotate:-1.5deg}
 .cuatro .boton:nth-child(2){translate:3px -2px;rotate:1.5deg}
 .cuatro .boton:nth-child(3){translate:-2px -1px;rotate:1deg}
@@ -87,8 +87,10 @@ a{color:inherit}
 .hero h1 .y{color:var(--amarillo);font-size:.7em}
 .hero h1 .fio{display:block;font-family:var(--f-mano);font-weight:700;font-size:.42em;color:var(--tinta);text-shadow:none;transform:rotate(3deg);margin-top:.2em}
 .hero .lugar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.museo{display:inline-flex;align-items:center;gap:.45rem;background:var(--papel);border:2.5px solid var(--tinta);border-radius:999px;padding:.15rem .7rem .15rem .55rem;font-weight:800;font-size:.85rem;color:var(--tinta)}
+.museo img{height:24px;width:auto;display:block}
 .chip{background:var(--amarillo);border:2.5px solid var(--tinta);border-radius:999px;padding:.25rem .85rem;font-weight:800;font-size:.95rem}
-.chip.azul{background:var(--azul);color:var(--papel)}.hero p.intro{max-width:30ch;margin-inline:auto;text-align:center;font-size:1.25rem;font-weight:700;text-wrap:balance}
+.chip.azul{background:var(--azul);color:var(--papel)}.hero p.intro{max-width:32ch;margin-inline:auto;text-align:center;font-size:1.05rem;line-height:1.35;font-weight:700;text-wrap:balance}
 .nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
 .btn{appearance:none;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;color:var(--tinta);
   background:var(--papel);border:3px solid var(--tinta);border-radius:14px;padding:.65rem 1.05rem;
@@ -204,7 +206,7 @@ a{color:inherit}
 .collage .wrap{display:grid;gap:1.3rem}
 .taller{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:1.3rem;align-items:start}
 @media (max-width:760px){.taller{grid-template-columns:minmax(0,1fr)}}
-.lienzo{border:3px solid var(--tinta);box-shadow:6px 6px 0 var(--tinta);background:var(--papel);max-width:520px;width:100%}
+.lienzo{border:3px solid var(--tinta);box-shadow:6px 6px 0 var(--tinta);background:var(--papel);max-width:min(400px,calc(82svh * .5625));width:100%;justify-self:center}
 #cv{display:block;width:100%;height:auto;touch-action:none;cursor:grab}
 .herr{display:grid;gap:1rem;min-width:0}
 .grupo{display:grid;gap:.5rem}
@@ -239,9 +241,9 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   html{font-size:17.5px}
   body{font-size:18px}
   .band{padding-block:2.4rem}
-  .hero{padding-bottom:1.4rem}
+  .hero{padding-bottom:1rem}
   .hero h1{font-size:clamp(3rem,17vw,5rem)}
-  .hero p.intro{font-size:1.2rem}
+  .hero p.intro{font-size:1rem}
   .flota{width:64px;opacity:.85}
   .cuatro .btn.boton img{width:26px;height:26px}
   .lead{font-size:1.08rem}
@@ -250,7 +252,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   .foto figcaption{font-size:1.15rem;min-height:0}
   /* el lienzo queda fijo arriba mientras elegís dibujos y frases */
   .lienzo{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:3;justify-self:center;
-    width:min(100%, calc(52svh * .8));box-shadow:4px 4px 0 var(--tinta)}
+    width:min(100%, calc(56svh * .5625));box-shadow:4px 4px 0 var(--tinta)}
   .taller{gap:1.1rem}
   .sticker{width:60px;height:60px}
   .fila .btn.sm{min-height:44px}
@@ -303,7 +305,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <img class="pega" src="dibujos/cucaracha.png" alt="" style="right:6%;bottom:56px;width:40px;--r:28deg">
   <div class="wrap">
     <div class="lugar">
-      <span class="chip" data-i18n="muestra">Muestra</span><span class="chip azul">Museo Reina Sofía · Madrid</span>
+      <span class="chip" data-i18n="muestra">Muestra</span><span class="museo"><img src="museo-reina-sofia.svg" alt="Museo Reina Sofía" width="88" height="44"><span>Madrid</span></span>
       <div class="lang" id="lang">
         <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">LANG ▾</button>
         <div class="lang-menu" id="langMenu" role="menu" hidden></div>
@@ -373,19 +375,11 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
         <p data-i18n="pCollage">Sumá dibujos, frases y tu foto de la muestra. Arrastrá para mover, usá dos dedos para agrandar o girar.</p>
       </div>
       <div class="taller">
-        <div class="lienzo"><canvas id="cv" width="1080" height="1350" aria-label="Lienzo del collage"></canvas></div>
+        <div class="lienzo"><canvas id="cv" width="1080" height="1920" aria-label="Lienzo del collage"></canvas></div>
         <div class="herr">
           <div class="grupo">
             <b data-i18n="gDibujos">Dibujos</b>
             <div class="fila" id="stickers"></div>
-          </div>
-          <div class="grupo">
-            <b data-i18n="gFrases">Frases</b>
-            <div class="fila" id="frasesCollage"></div>
-            <form class="propia" id="formPropia">
-              <input id="textoPropio" maxlength="60" placeholder="Escribí tu frase" aria-label="Tu frase" data-i18n-ph="phFrase" data-i18n-aria="tuFrase">
-              <button class="btn sm am" type="submit" data-i18n="sumar">Sumar</button>
-            </form>
           </div>
           <div class="grupo">
             <b data-i18n="gFoto">Tu foto</b>
@@ -395,6 +389,14 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
               <label class="btn sm" for="subirFoto" data-i18n="subirFoto">Subir foto</label>
               <input id="subirFoto" type="file" accept="image/*" hidden>
             </div>
+          </div>
+          <div class="grupo">
+            <b data-i18n="gFrases">Frases</b>
+            <div class="fila" id="frasesCollage"></div>
+            <form class="propia" id="formPropia">
+              <input id="textoPropio" maxlength="60" placeholder="Escribí tu frase" aria-label="Tu frase" data-i18n-ph="phFrase" data-i18n-aria="tuFrase">
+              <button class="btn sm am" type="submit" data-i18n="sumar">Sumar</button>
+            </form>
           </div>
           <div class="grupo">
             <b data-i18n="gFondo">Fondo</b>
@@ -408,6 +410,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
               <button class="btn sm" type="button" data-acc="izq" aria-label="Girar a la izquierda" data-i18n-aria="girarIzq">↺</button>
               <button class="btn sm" type="button" data-acc="der" aria-label="Girar a la derecha" data-i18n-aria="girarDer">↻</button>
               <button class="btn sm" type="button" data-acc="arriba" data-i18n="adelante">Adelante</button>
+              <button class="btn sm" type="button" data-acc="abajo" data-i18n="atras">Atrás</button>
               <button class="btn sm" type="button" data-acc="borrar" data-i18n="quitar">Quitar</button>
             </div>
           </div>
@@ -654,7 +657,7 @@ function hacerTira(texto,color){
   return c;
 }
 function agregar(img,opts={}){
-  const it={img,x:opts.x??W/2+(Math.random()-.5)*300,y:opts.y??H/2+(Math.random()-.5)*400,s:opts.s??1,r:opts.r??(Math.random()-.5)*.4};
+  const it={img,x:opts.x??W/2+(Math.random()-.5)*300,y:opts.y??H/2+(Math.random()-.5)*700,s:opts.s??1,r:opts.r??(Math.random()-.5)*.4};
   items.push(it);sel=it;dibujar();mostrarEdicion();return it;
 }
 function agregarTexto(t,opts){
@@ -700,7 +703,8 @@ document.getElementById("edicion").addEventListener("click",e=>{
   const a=e.target.closest("[data-acc]")?.dataset.acc;if(!a||!sel)return;
   if(a==="mas")sel.s=Math.min(6,sel.s*1.15);if(a==="menos")sel.s=Math.max(.15,sel.s/1.15);
   if(a==="izq")sel.r-=.2;if(a==="der")sel.r+=.2;
-  if(a==="arriba"){items=items.filter(x=>x!==sel);items.push(sel)}
+  // capas: Adelante sube una, Atrás baja una
+  if(a==="arriba"||a==="abajo"){const i=items.indexOf(sel),j=a==="arriba"?Math.min(items.length-1,i+1):Math.max(0,i-1);items.splice(i,1);items.splice(j,0,sel)}
   if(a==="borrar"){items=items.filter(x=>x!==sel);sel=null;mostrarEdicion()}
   dibujar();
 });
@@ -771,11 +775,11 @@ document.getElementById("sacarFoto").addEventListener("change",fotoAlLienzo);
 function estado(t){document.getElementById("estado").textContent=t}
 function inicial(){
   items=[];sel=null;fondo=FONDOS[0].c;fd.querySelectorAll("button").forEach((x,i)=>x.setAttribute("aria-pressed",i===0));
-  agregar(dibujo("sol").canvas,{x:820,y:230,s:1.8,r:.2});
-  agregar(dibujo("flor").canvas,{x:230,y:1050,s:2,r:-.2});
-  agregar(dibujo("corazon").canvas,{x:850,y:980,s:1.3,r:.15});
+  agregar(dibujo("sol").canvas,{x:820,y:330,s:1.8,r:.2});
+  agregar(dibujo("flor").canvas,{x:230,y:1500,s:2,r:-.2});
+  agregar(dibujo("corazon").canvas,{x:850,y:1380,s:1.3,r:.15});
   const fin=()=>{sel=null;mostrarEdicion();dibujar()};
-  Promise.resolve(agregarTexto("Belleza y felicidad",{x:470,y:560,s:1.25,r:-.08})).then(fin,fin);
+  Promise.resolve(agregarTexto("Belleza y felicidad",{x:480,y:820,s:1.25,r:-.08})).then(fin,fin);
 }
 document.getElementById("limpiar").onclick=()=>{inicial();document.getElementById("resultado").hidden=true;estado("")};
 inicial();
