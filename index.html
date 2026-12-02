@@ -70,13 +70,14 @@ a{color:inherit}
 .btn.boton img{width:38px;height:38px;object-fit:contain;flex:none;transition:transform .2s}
 /* "Hacé tu collage" destacado arriba; abajo cuatro botones iguales, apenas corridos */
 .nav{display:grid!important;grid-template-columns:1fr!important;gap:1rem;width:100%;max-width:560px;margin-inline:auto}
-.btn.destacado{justify-content:center;gap:.7rem;background:var(--amarillo);font-family:var(--f-display);font-weight:400;font-size:clamp(1.35rem,6.6vw,2.1rem);white-space:nowrap;
-  padding:.8rem .8rem;border-width:4px;border-radius:22px;box-shadow:7px 7px 0 var(--tinta);rotate:-1.5deg}
-.btn.destacado img{width:40px;height:40px}
+.btn.destacado{justify-self:center;width:min(58%,300px);min-height:96px;justify-content:center;gap:.5rem;background:var(--amarillo);
+  font-family:var(--f-display);font-weight:400;font-size:1.3rem;line-height:1.05;text-align:center;padding:.6rem .7rem;border-width:4px;border-radius:20px;
+  box-shadow:6px 6px 0 var(--tinta);rotate:-2deg;margin-top:.2rem}
+.btn.destacado img{width:34px;height:34px}
 @media (prefers-reduced-motion: no-preference){.btn.destacado{animation:latido 2.4s ease-in-out infinite}}
 @keyframes latido{0%,100%{scale:1}50%{scale:1.04}}
 .cuatro{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:.8rem .7rem}
-.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.15;min-height:78px;padding:.55rem .6rem;font-size:1rem}
+.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.12;min-height:92px;padding:.55rem .5rem;gap:.4rem;font-size:1.16rem}
 .cuatro .boton:nth-child(1){translate:-3px 2px;rotate:-1.5deg}
 .cuatro .boton:nth-child(2){translate:3px -2px;rotate:1.5deg}
 .cuatro .boton:nth-child(3){translate:-2px -1px;rotate:1deg}
@@ -242,7 +243,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   .hero h1{font-size:clamp(3rem,17vw,5rem)}
   .hero p.intro{font-size:1.2rem}
   .flota{width:64px;opacity:.85}
-  .cuatro .btn.boton img{width:32px;height:32px}
+  .cuatro .btn.boton img{width:26px;height:26px}
   .lead{font-size:1.08rem}
   .galeria{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
   .foto{box-shadow:3px 3px 0 var(--tinta);padding:.4rem .4rem .25rem}
@@ -311,13 +312,13 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <h1 class="logo-h1"><img class="logo" id="logo" src="logo.png" alt="Belleza y Felicidad Fiorito" width="352" height="418" draggable="false"></h1>
     <p class="intro" data-i18n="intro">Un proyecto cultural de vecinas y artistas que desarrolla actividades desde 2003 en Villa Fiorito, Buenos Aires.</p>
     <nav class="nav" aria-label="Secciones">
-      <a class="btn boton destacado" href="#collage"><img src="dibujos/mariposa.png" alt=""><span data-i18n="nav2">Hacé tu collage!!!</span><img src="dibujos/corazon-mano.png" alt=""></a>
       <div class="cuatro">
         <a class="btn boton" href="#proyecto"><img src="dibujos/corazon-mano.png" alt=""><span data-i18n="nav1">Conocé el proyecto</span></a>
         <a class="btn boton rosa" href="#fotos"><img src="dibujos/cucaracha.png" alt=""><span data-i18n="nav5">Mirá lo que hacemos en Fiorito!</span></a>
         <a class="btn boton az" href="#muestras"><img src="dibujos/chica.png" alt=""><span data-i18n="nav3">Visitá la galería</span></a>
         <a class="btn boton ve" href="#redes"><img src="dibujos/perro.png" alt=""><span data-i18n="nav4">Seguinos en redes!!!</span></a>
       </div>
+      <a class="btn boton destacado" href="#collage"><img src="dibujos/mariposa.png" alt=""><span data-i18n="nav2">Hacé tu collage!!!</span></a>
     </nav>
   </div>
   <div class="cinta" aria-hidden="true"><div class="cinta-mov"><span>BELLEZA Y FELICIDAD FIORITO ✶ VILLA FIORITO ✶ BUENOS AIRES ✶ 2003 ✶ </span><span>BELLEZA Y FELICIDAD FIORITO ✶ VILLA FIORITO ✶ BUENOS AIRES ✶ 2003 ✶ </span></div></div>
