@@ -92,7 +92,8 @@ a{color:inherit}
 .museo + .cinta{margin-top:1.2rem}
 .candado[aria-pressed="true"]{background:var(--rosa);color:var(--papel)}
 #edicion.fijo [data-acc=mas],#edicion.fijo [data-acc=menos],#edicion.fijo [data-acc=izq],#edicion.fijo [data-acc=der]{opacity:.35;pointer-events:none}
-.volver{justify-self:start;width:max-content;display:inline-flex;align-items:center;gap:.3rem;background:var(--papel);color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;padding:.15rem .7rem;font-weight:800;font-size:.8rem;line-height:1.3;text-decoration:none;box-shadow:2px 2px 0 var(--tinta);position:relative;z-index:2;margin-bottom:.2rem}
+#compartir.grande{justify-self:center;font-size:1.25rem;padding:.8rem 1.6rem;min-height:60px}
+.volver{position:fixed!important;top:calc(env(safe-area-inset-top,0px) + 8px);left:calc(env(safe-area-inset-left,0px) + 10px);z-index:50!important;margin:0!important;justify-self:start;width:max-content;display:inline-flex;align-items:center;gap:.3rem;background:var(--papel);color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;padding:.15rem .7rem;font-weight:800;font-size:.8rem;line-height:1.3;text-decoration:none;box-shadow:2px 2px 0 var(--tinta);position:relative;z-index:2;margin-bottom:.2rem}
 body.vistas :is(header.hero, main > section, footer.redes):not(.en-vista){display:none!important}
 body.vistas .en-vista{min-height:100svh}
 .arroba .cartel{justify-self:start;background:var(--rosa);color:var(--papel);border:2.5px solid var(--tinta);border-radius:10px;padding:.2rem .7rem;font-family:var(--f-display);font-size:1.4rem;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--tinta)}
@@ -259,7 +260,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   .foto{box-shadow:3px 3px 0 var(--tinta);padding:.4rem .4rem .25rem}
   .foto figcaption{font-size:1.15rem;min-height:0}
   /* el lienzo queda fijo arriba mientras elegís dibujos y frases */
-  .lienzo{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:3;justify-self:center;
+  .lienzo{position:sticky;top:calc(env(safe-area-inset-top,0px) + 46px);z-index:3;justify-self:center;
     width:min(100%, calc(56svh * .5625));box-shadow:4px 4px 0 var(--tinta)}
   .taller{gap:1.1rem}
   .sticker{width:60px;height:60px}
@@ -428,8 +429,8 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
               <button class="btn sm candado" type="button" data-acc="candado" aria-pressed="false" aria-label="Fijar el elemento" data-i18n-aria="fijar"><span aria-hidden="true">🔓</span></button>
             </div>
           </div>
+          <button class="btn rosa grande" id="compartir" type="button" data-i18n="compartir">Compartir imagen</button>
           <div class="fila">
-            <button class="btn az" id="compartir" type="button" data-i18n="compartir">Compartir imagen</button>
             <button class="btn ve" id="guardar" type="button" data-i18n="guardar">Guardar imagen</button>
             <button class="btn sm" id="limpiar" type="button" data-i18n="limpiar">Empezar de cero</button>
           </div>
