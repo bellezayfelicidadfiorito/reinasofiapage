@@ -35,18 +35,18 @@ a{color:inherit}
 
 /* HERO */
 .hero{background:var(--rosa) radial-gradient(circle,rgba(255,210,63,.55) 2.2px,transparent 2.8px) 0 0/24px 24px;color:var(--tinta);position:relative;overflow:hidden;
-  margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + .8rem);padding-bottom:1.2rem}
-.hero .wrap{position:relative;display:grid;gap:.7rem}
+  margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.5rem);padding-bottom:1.6rem}
+.hero .wrap{position:relative;display:grid;gap:1.2rem}
 .hero h1{font-size:clamp(3.2rem,15vw,8.5rem);color:var(--papel);
   text-shadow:4px 4px 0 var(--tinta);transform:rotate(-2deg);transform-origin:left}
 /* título = logo; multiply deja ver el rosa donde el logo es blanco (sin z-index ni transform en los padres para que mezcle con el fondo) */
 .hero h1.logo-h1{transform:none;text-shadow:none;line-height:0}
 /* logo 3D: capas apiladas en Z dan espesor; gira solo en el eje Y */
-.hero h1.logo-h1{display:grid;justify-items:center;margin:0}
-.logo{display:block;width:min(56vw,280px,calc(27svh * .84));height:auto;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;will-change:transform;
+.hero h1.logo-h1{display:grid;justify-items:center;margin-block:.4rem .2rem}
+.logo{display:block;width:min(74vw,330px);height:auto;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;will-change:transform;
   filter:drop-shadow(6px 6px 0 rgba(29,18,48,.35))}
 /* rayos de sol que giran detrás del logo */
-.rayos{position:absolute;left:50%;top:200px;width:1100px;height:1100px;margin:-550px 0 0 -550px;border-radius:50%;pointer-events:none;
+.rayos{position:absolute;left:50%;top:330px;width:1100px;height:1100px;margin:-550px 0 0 -550px;border-radius:50%;pointer-events:none;
   background:repeating-conic-gradient(rgba(255,214,234,.38) 0 8deg,transparent 8deg 16deg);
   -webkit-mask:radial-gradient(circle,#000 0 25%,transparent 62%);mask:radial-gradient(circle,#000 0 25%,transparent 62%)}
 @media (prefers-reduced-motion: no-preference){.rayos{animation:girar 70s linear infinite}}
@@ -60,7 +60,7 @@ a{color:inherit}
 @keyframes menea{from{transform:rotate(calc(var(--r,0deg) - 6deg))}to{transform:rotate(calc(var(--r,0deg) + 6deg)) translateY(-6px)}}
 @keyframes camina{0%{left:-100px;transform:scaleX(-1)}48%{left:calc(100% + 10px);transform:scaleX(-1)}50%{left:calc(100% + 10px);transform:scaleX(1)}98%{left:-100px;transform:scaleX(1)}100%{left:-100px;transform:scaleX(-1)}}
 /* cinta que corre abajo */
-.cinta{position:relative;margin-top:1.4rem;background:var(--tinta);color:var(--amarillo);border-block:3px solid var(--tinta);overflow:hidden;transform:rotate(-2deg);margin-inline:-10px;padding-block:.45rem}
+.cinta{position:relative;margin-top:2.4rem;background:var(--tinta);color:var(--amarillo);border-block:3px solid var(--tinta);overflow:hidden;transform:rotate(-2deg);margin-inline:-10px;padding-block:.45rem}
 .cinta-mov{display:flex;width:max-content;font-family:var(--f-display);font-size:1.25rem;white-space:nowrap}
 .cinta-mov span{padding-right:.6rem}
 @media (prefers-reduced-motion: no-preference){.cinta-mov{animation:corre 22s linear infinite}}
@@ -69,15 +69,15 @@ a{color:inherit}
 .btn.boton{gap:.5rem;font-size:1.05rem;padding:.6rem .9rem .6rem .6rem;border-radius:16px}
 .btn.boton img{width:38px;height:38px;object-fit:contain;flex:none;transition:transform .2s}
 /* "Hacé tu collage" destacado arriba; abajo cuatro botones iguales, apenas corridos */
-.nav{display:grid!important;grid-template-columns:1fr!important;gap:.65rem;width:100%;max-width:560px;margin-inline:auto}
-.btn.destacado{justify-self:center;width:min(58%,300px);min-height:62px;justify-content:center;gap:.5rem;background:var(--amarillo);
+.nav{display:grid!important;grid-template-columns:1fr!important;gap:1rem;width:100%;max-width:560px;margin-inline:auto}
+.btn.destacado{justify-self:center;width:min(58%,300px);min-height:96px;justify-content:center;gap:.5rem;background:var(--amarillo);
   font-family:var(--f-display);font-weight:400;font-size:1.3rem;line-height:1.05;text-align:center;padding:.6rem .7rem;border-width:4px;border-radius:20px;
   box-shadow:6px 6px 0 var(--tinta);rotate:-2deg;margin-top:.2rem}
 .btn.destacado img{width:34px;height:34px}
 @media (prefers-reduced-motion: no-preference){.btn.destacado{animation:latido 2.4s ease-in-out infinite}}
 @keyframes latido{0%,100%{scale:1}50%{scale:1.04}}
-.cuatro{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:.6rem .6rem}
-.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.1;min-height:66px;padding:.4rem .5rem;gap:.4rem;font-size:1.1rem}
+.cuatro{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:.8rem .7rem}
+.cuatro .boton{justify-content:flex-start;text-align:left;line-height:1.12;min-height:92px;padding:.55rem .5rem;gap:.4rem;font-size:1.16rem}
 .cuatro .boton:nth-child(1){translate:-3px 2px;rotate:-1.5deg}
 .cuatro .boton:nth-child(2){translate:3px -2px;rotate:1.5deg}
 .cuatro .boton:nth-child(3){translate:-2px -1px;rotate:1deg}
@@ -87,10 +87,14 @@ a{color:inherit}
 .hero h1 .y{color:var(--amarillo);font-size:.7em}
 .hero h1 .fio{display:block;font-family:var(--f-mano);font-weight:700;font-size:.42em;color:var(--tinta);text-shadow:none;transform:rotate(3deg);margin-top:.2em}
 .hero .lugar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
-.museo{display:inline-flex;align-items:center;gap:.45rem;background:var(--papel);border:2.5px solid var(--tinta);border-radius:999px;padding:.15rem .7rem .15rem .55rem;font-weight:800;font-size:.85rem;color:var(--tinta)}
-.museo img{height:24px;width:auto;display:block}
+.museo{position:relative;display:block;width:max-content;margin:1.6rem 0 0 1rem;background:var(--papel);border:2.5px solid var(--tinta);border-radius:12px;padding:.35rem .6rem;box-shadow:3px 3px 0 var(--tinta)}
+.museo img{height:38px;width:auto;display:block}
+.museo + .cinta{margin-top:1.2rem}
+.volver{justify-self:start;width:max-content;background:var(--papel);color:var(--tinta);position:relative;z-index:2;margin-bottom:.2rem}
+.arroba .cartel{justify-self:start;background:var(--rosa);color:var(--papel);border:2.5px solid var(--tinta);border-radius:10px;padding:.2rem .7rem;font-family:var(--f-display);font-size:1.4rem;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--tinta)}
+#igUser{font-weight:800;font-size:1.1rem}
 .chip{background:var(--amarillo);border:2.5px solid var(--tinta);border-radius:999px;padding:.25rem .85rem;font-weight:800;font-size:.95rem}
-.chip.azul{background:var(--azul);color:var(--papel)}.hero p.intro{max-width:32ch;margin-inline:auto;text-align:center;font-size:1.05rem;line-height:1.35;font-weight:700;text-wrap:balance}
+.chip.azul{background:var(--azul);color:var(--papel)}.hero p.intro{max-width:30ch;margin-inline:auto;text-align:center;font-size:1.25rem;font-weight:700;text-wrap:balance}
 .nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
 .btn{appearance:none;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;color:var(--tinta);
   background:var(--papel);border:3px solid var(--tinta);border-radius:14px;padding:.65rem 1.05rem;
@@ -241,9 +245,9 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   html{font-size:17.5px}
   body{font-size:18px}
   .band{padding-block:2.4rem}
-  .hero{padding-bottom:1rem}
+  .hero{padding-bottom:1.4rem}
   .hero h1{font-size:clamp(3rem,17vw,5rem)}
-  .hero p.intro{font-size:1rem}
+  .hero p.intro{font-size:1.2rem}
   .flota{width:64px;opacity:.85}
   .cuatro .btn.boton img{width:26px;height:26px}
   .lead{font-size:1.08rem}
@@ -293,7 +297,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
 .lang-menu button[aria-checked="true"]{background:var(--amarillo)}
 </style>
 
-<header class="hero">
+<header class="hero" id="inicio">
   <div class="rayos" aria-hidden="true"></div>
   <img class="flota" data-doodle="flor" alt="" style="right:3%;top:13%">
   <img class="flota" data-doodle="estrella" alt="" style="left:2%;top:34%">
@@ -305,7 +309,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <img class="pega" src="dibujos/cucaracha.png" alt="" style="right:6%;bottom:56px;width:40px;--r:28deg">
   <div class="wrap">
     <div class="lugar">
-      <span class="chip" data-i18n="muestra">Muestra</span><span class="museo"><img src="museo-reina-sofia.svg" alt="Museo Reina Sofía" width="88" height="44"><span>Madrid</span></span>
+      <span class="chip" data-i18n="muestra">Muestra</span><span class="chip azul">Museo Reina Sofía · Madrid</span>
       <div class="lang" id="lang">
         <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">LANG ▾</button>
         <div class="lang-menu" id="langMenu" role="menu" hidden></div>
@@ -323,12 +327,14 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
       <a class="btn boton destacado" href="#collage"><img src="dibujos/mariposa.png" alt=""><span data-i18n="nav2">Hacé tu collage!!!</span></a>
     </nav>
   </div>
+  <a class="museo" href="https://www.museoreinasofia.es/" target="_blank" rel="noopener"><img src="museo-reina-sofia.svg" alt="Museo Reina Sofía" width="88" height="44"></a>
   <div class="cinta" aria-hidden="true"><div class="cinta-mov"><span>BELLEZA Y FELICIDAD FIORITO ✶ VILLA FIORITO ✶ BUENOS AIRES ✶ 2003 ✶ </span><span>BELLEZA Y FELICIDAD FIORITO ✶ VILLA FIORITO ✶ BUENOS AIRES ✶ 2003 ✶ </span></div></div>
 </header>
 
 <main>
   <section class="band proyecto" id="proyecto">
     <div class="wrap">
+      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
       <div style="display:grid;gap:.8rem">
         <span class="eyebrow" data-i18n="eyProyecto">El proyecto</span>
         <h2 data-i18n="h2Proyecto">Arte, trabajo y lucha en el barrio</h2>
@@ -345,6 +351,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <img class="flota adorno" src="dibujos/perro.png" alt="" style="right:-10px;top:18px;width:96px">
     <img class="flota adorno" data-doodle="estrella" alt="" style="left:58%;top:6px;width:52px">
     <div class="wrap" style="display:grid;gap:1.4rem">
+      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyProyectos">Proyectos</span>
         <h2 data-i18n="h2Hacemos">Lo que hacemos en Fiorito</h2>
@@ -357,6 +364,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
     <img class="flota adorno" src="dibujos/chica.png" alt="" style="right:-8px;top:24px;width:78px">
     <img class="flota adorno" data-doodle="ojo" alt="" style="left:62%;top:10px;width:58px">
     <div class="wrap" style="display:grid;gap:1.4rem">
+      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyGaleria">La galería</span>
         <h2 data-i18n="h2Muestras">Muestras en la galería BYF</h2>
@@ -369,6 +377,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <section class="band fiesta collage" id="collage">
     <img class="flota adorno" src="dibujos/mariposa.png" alt="" style="right:-6px;top:14px;width:80px">
     <div class="wrap">
+      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
       <div class="cabeza">
         <span class="eyebrow" data-i18n="eyCollage">Collage</span>
         <h2 data-i18n="h2Collage">Armá tu collage y compartilo</h2>
@@ -424,6 +433,11 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
             <p data-i18n-html="resultado">Si no se guardó, mantené apretada la imagen y elegí <b>Guardar imagen</b>. Después subila a tus redes con estas etiquetas:</p>
             <img id="resImg" alt="Tu collage">
           </div>
+          <div class="grupo arroba">
+            <b class="cartel" data-i18n="arrobanos">Arrobanos en IG!!</b>
+            <div class="tags" id="igUser">@bellezayfelicidadfiorito</div>
+            <div class="fila"><button class="btn sm rosa" id="copiarIg" type="button" data-i18n="copiar">Copiar</button></div>
+          </div>
           <div class="grupo">
             <b data-i18n="gTags">Etiquetas para tus redes</b>
             <div class="tags" id="tags">#BellezaYFelicidadFiorito #MuseoReinaSofia #VillaFiorito</div>
@@ -453,6 +467,7 @@ button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   <img class="flota adorno" src="dibujos/cucaracha.png" alt="" style="left:22%;top:14px;width:50px">
   <img class="flota adorno" data-doodle="flor" alt="" style="right:30%;bottom:22px;width:70px">
   <div class="wrap">
+      <a class="btn sm volver" href="#inicio"><span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span></a>
     <h2 data-i18n="redesTitulo">Nuestras redes!!</h2>
     <div class="redes-botones">
       <a class="red ig" href="https://www.instagram.com/bellezayfelicidadfiorito/" target="_blank" rel="noopener">
@@ -677,8 +692,12 @@ function dibujar(conSel=true){
     cx.restore();
   });
   // firma
-  cx.font="700 38px Gaegu, 'Comic Sans MS', cursive";cx.fillStyle=fondo===COL.tinta||fondo===COL.az?COL.papel:COL.tinta;cx.textAlign="right";cx.textBaseline="bottom";
-  cx.fillText("Belleza y Felicidad Fiorito · Museo Reina Sofía",W-30,H-24);cx.textAlign="left";
+  {const f=n=>"700 "+n+"px Gaegu, 'Comic Sans MS', cursive",l1="Belleza y Felicidad Fiorito",l2="Museo Reina Sofía · Madrid";
+  cx.save();cx.textBaseline="middle";cx.textAlign="center";
+  cx.font=f(78);const w1=cx.measureText(l1).width;cx.font=f(50);const w2=cx.measureText(l2).width;
+  const bw=Math.min(W-80,Math.max(w1,w2)+80),bh=170;cx.translate(W/2,H-130);cx.rotate(-.025);
+  cx.fillStyle=COL.am;cx.strokeStyle=COL.rosa;cx.lineWidth=7;cx.beginPath();cx.roundRect(-bw/2,-bh/2,bw,bh,26);cx.fill();cx.stroke();
+  cx.fillStyle=COL.rosa;cx.font=f(78);cx.fillText(l1,0,-28,bw-50);cx.font=f(50);cx.fillText(l2,0,46,bw-50);cx.restore()}
 }
 function aLocal(it,px,py){const dx=px-it.x,dy=py-it.y,c=Math.cos(-it.r),s=Math.sin(-it.r);return[(dx*c-dy*s)/it.s,(dx*s+dy*c)/it.s]}
 function tocar(px,py){for(let i=items.length-1;i>=0;i--){const it=items[i];const[lx,ly]=aLocal(it,px,py);if(Math.abs(lx)<=it.img.width/2+10&&Math.abs(ly)<=it.img.height/2+10)return it}return null}
@@ -819,6 +838,11 @@ document.getElementById("copiarTags").onclick=()=>{
   const t=document.getElementById("tags").textContent;
   const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("tags"));const s=getSelection();s.removeAllRanges();s.addRange(r)};
   try{navigator.clipboard.writeText(t).then(()=>estado(T("copiadas")),()=>{sel();estado(T("seleccionadas"))})}catch(e){sel();estado(T("seleccionadas"))}
+};
+document.getElementById("copiarIg").onclick=()=>{
+  const el=document.getElementById("igUser"),t=el.textContent;
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  try{navigator.clipboard.writeText(t).then(()=>estado(T("copiado")),()=>{sel();estado(T("seleccionadas"))})}catch(e){sel();estado(T("seleccionadas"))}
 };
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>dibujar());
 
